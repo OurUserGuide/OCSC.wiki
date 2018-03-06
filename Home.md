@@ -14,16 +14,16 @@ System Setup
 		
 Product Setup		
   - Process Flow Design Tools & Application	
-		- Process-Flows Documentation (52 Pgs)
-		- Forms Builder (22 Pgs)
+    - Process-Flows Documentation (52 Pgs)
+    - Forms Builder (22 Pgs)
 		
   - Product Cataog	
-		- Product Documentation (29 Pgs)
-		- Product and Catalog Publishing (5 Pgs)
-		- Link Product to Process (6 Pgs)
-		- Copy an existing Course of Module (1 Pg)
-		- Product Catalogue with Advance Search Capabilities (2 Pgs - Wiki)
-		- Product Activation/ Deactivation (3 Pgs)
+    - Product Documentation (29 Pgs)
+    - Product and Catalog Publishing (5 Pgs)
+    - Link Product to Process (6 Pgs)
+    - Copy an existing Course of Module (1 Pg)
+    - Product Catalogue with Advance Search Capabilities (2 Pgs - Wiki)
+    - Product Activation/ Deactivation (3 Pgs)
 		
 Contact Management		
   - OCSC - Enterprise Contact Management (29 Pgs)	
