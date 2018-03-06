@@ -16,8 +16,10 @@ Our Design Approach
 
 3. Customer Journey Path Focused
    * Web Content Tracking, to measure how often a specific product/ad/page was displayed on our website or how often it was clicked. The collection of relevant data points, which could be used for Web analytics to measure, collect, analyze and report web data for purposes of understanding and optimizing web usage for business decisions.
+
 ![](https://www.sambaash.com/documents/26360/963815/Screen+Shot+-+Content+Tracking.png/9ef0302f-823b-40ad-9ee6-9f2d3c7dc51b?t=1515996811000)
    Content Tracking (Data Collection Points)
-https://www.sambaash.com/documents/26360/963815/Screen+Shot+-+BI+.png/61705e14-73e0-4624-9183-322d315ee3fb?t=1515998841896
+
+![](https://www.sambaash.com/documents/26360/963815/Screen+Shot+-+BI+.png/61705e14-73e0-4624-9183-322d315ee3fb?t=1515998841896)
     Business Intelligence Report
 
