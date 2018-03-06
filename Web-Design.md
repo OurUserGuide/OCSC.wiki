@@ -13,3 +13,11 @@ Our Design Approach
     * Mobile first", as the name suggests, means that we start the product design from the mobile end in which it has more restrictions, then expand its features to create a tablet or desktop version.
     * It also known as Multi screen designing, regardless of what devices that we are using.
     * Mobile first is making the web site load faster. Decreasing the site’s loading speed matters.
+
+3. Customer Journey Path Focused
+   * Web Content Tracking, to measure how often a specific product/ad/page was displayed on our website or how often it was clicked. The collection of relevant data points, which could be used for Web analytics to measure, collect, analyze and report web data for purposes of understanding and optimizing web usage for business decisions.
+![](https://www.sambaash.com/documents/26360/963815/Screen+Shot+-+Content+Tracking.png/9ef0302f-823b-40ad-9ee6-9f2d3c7dc51b?t=1515996811000)
+   Content Tracking (Data Collection Points)
+https://www.sambaash.com/documents/26360/963815/Screen+Shot+-+BI+.png/61705e14-73e0-4624-9183-322d315ee3fb?t=1515998841896
+    Business Intelligence Report
+
