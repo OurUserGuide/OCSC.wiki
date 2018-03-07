@@ -1,8 +1,6 @@
-
-
 <p><strong>Tags and Categories</strong> are two important tools that we can use to help organize information on our portal.&nbsp;</p>
 
-<p>><img alt="" src="https://www.sambaash.com/documents/26360/976201/Categorization+and+Tag.jpg/598b4e69-51fa-4fe8-8859-f2772240f5f5?t=1517295676156" /></p>
+<p><img alt="" src="https://www.sambaash.com/documents/26360/976201/Categorization+and+Tag.jpg/598b4e69-51fa-4fe8-8859-f2772240f5f5?t=1517295676156" /></p>
 
 <p>&nbsp;</p>
 
