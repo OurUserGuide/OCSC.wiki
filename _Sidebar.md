@@ -1,6 +1,6 @@
 Web Front Deployment		
   - [Web Design Approach](https://github.com/OurUserGuide/OCSC/wiki/Web-Design)	
-  - Designs and Layouts	
+  - [Designs and Layouts](https://github.com/OurUserGuide/OCSC/wiki/Web-Designs-and-Layout)	
   - Content Categorisation	
   - Web Optimisation	
   - Minisite Cover Section	
