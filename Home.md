@@ -1,5 +1,5 @@
 Web Front Deployment		
-  - Web Design - Approach (7 Pgs)	
+  - [Web Design Approach (7 Pgs)](https://github.com/OurUserGuide/OCSC/wiki/Web-Design)	
   - Designs and Layouts (est 20 Pgs)	
   - Content Categorisation (10 Pgs)	
   - Web Optimisation (4 Pgs)	
