@@ -1,6 +1,6 @@
 Web Front Deployment		
   - [Web Design Approach (7 Pgs)](https://github.com/OurUserGuide/OCSC/wiki/Web-Design)	
-  - Designs and Layouts (est 20 Pgs)	
+  - [Designs and Layouts](https://github.com/OurUserGuide/OCSC/wiki/Web-Designs-and-Layout) (est 20 Pgs)	
   - Content Categorisation (10 Pgs)	
   - Web Optimisation (4 Pgs)	
   - Minisite Cover Section (12 Pgs - RELC Iteration 2)	
