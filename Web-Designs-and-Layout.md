@@ -1,8 +1,7 @@
 ## Web Designs
 
-```
-Our Design approach : Embrace an Outside-in approach and the organization is able to align to a customer journey.
-```
+**Our Design approach** : Embrace an Outside-in approach and the organization is able to align to a customer journey.
+
 1.   Flat and minimalistic design framework.
 
 2.   Mobile Centric web design (small screens), mobile first approach - start the production design from the mobile end which has more restrictions, then expand it's feature to create a tablet or desktop version.
@@ -11,7 +10,9 @@ Our Design approach : Embrace an Outside-in approach and the organization is abl
 
 Mobile First Approach
 
+
 ![Expand to Desktop version](https://www.sambaash.com/documents/26360/974501/Original+Screen+R.png/e4b9b687-7999-402f-9be3-9194064ba189?t=1516687409829)
 
 Expand to Desktop Version
+
 
