@@ -8,7 +8,7 @@
 
 ![Mobile First](https://www.sambaash.com/documents/26360/974501/mobile+first+design+R.png/1a9d6b00-242b-4fb1-acdb-f95d2f365e83?t=1516687252000)
 
-  Mobile First Approach
+  <center>Mobile First Approach</center>
 
 
 ![Expand to Desktop version](https://www.sambaash.com/documents/26360/974501/Original+Screen+R.png/e4b9b687-7999-402f-9be3-9194064ba189?t=1516687409829)
