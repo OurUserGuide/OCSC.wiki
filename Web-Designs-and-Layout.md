@@ -8,11 +8,15 @@
 
 ![Mobile First](https://www.sambaash.com/documents/26360/974501/mobile+first+design+R.png/1a9d6b00-242b-4fb1-acdb-f95d2f365e83?t=1516687252000)
 
-Mobile First Approach
+  Mobile First Approach
 
 
 ![Expand to Desktop version](https://www.sambaash.com/documents/26360/974501/Original+Screen+R.png/e4b9b687-7999-402f-9be3-9194064ba189?t=1516687409829)
 
-Expand to Desktop Version
+  Expand to Desktop Version
 
+3.   Mobile friendly design make our site load faster.
 
+* Designing things for a multi screen world regardless what device they are using
+* Easy navigation : clearly marked and easily used
+* Social buttons - Static and Clear
