@@ -20,3 +20,7 @@
 * Designing things for a multi screen world regardless what device they are using
 * Easy navigation : clearly marked and easily used
 * Social buttons - Static and Clear
+
+![Social Icon](https://www.sambaash.com/documents/26360/974501/social+connect.PNG/f7c80d59-ac2d-486f-82e8-46eedd14051a?t=1516687819751)
+
+* Main CSS of the website for mobile screens and variable CSS kicks in when the screen gets larger.
